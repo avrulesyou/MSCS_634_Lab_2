@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🍷 MSCS-634 Lab 2
+#  MSCS-634 Lab 2
 
 ### Classification Using KNN and RNN Algorithms
 
